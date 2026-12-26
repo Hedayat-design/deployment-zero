@@ -2,6 +2,8 @@
 
 A browser game about forward deployed engineering. You put an AI booking agent into a hospital. It breaks something. You read the logs, query the records, find the cause, fix it and leave. Then the hospital runs on without you, to see if the fix holds.
 
+**[Play it](https://hedayat-design.github.io/deployment-zero/)**
+
 ![Shift 1: idle chats have used up every database connection](docs/shift-1.jpg)
 
 ## Where it stands
@@ -9,6 +11,7 @@ A browser game about forward deployed engineering. You put an AI booking agent i
 | | |
 |---|---|
 | Five shifts | Built. Each played from briefing to report in a browser |
+| Online | Yes, on GitHub Pages. To update it, run the `pages` workflow by hand |
 | Tests | 51 pass. Right fixes work and tempting wrong ones fail, on five different random days per case |
 | Phone | Works. A computer is better |
 | Is it fun, and is it clear? | **Not known.** Nobody but its builder has played it |
