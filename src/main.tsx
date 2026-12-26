@@ -31,7 +31,7 @@ function Home({ assets, best, onPlay }: { assets: Assets; best: Best; onPlay: (i
           <h1>Deployment Zero</h1>
           <p class="lead">The city's systems are failing. You're the engineer they sent to the hospital.</p>
           <p>Put an AI booking agent live. When it breaks something, read the logs, query the records, find the cause and fix it. Then leave, and see if the fix holds.</p>
-          <p class="row"><button class="main" onClick={() => onPlay(next)}>{!Object.keys(best).length ? "Start the first shift" : SHIFTS.every((s) => best[s.id]?.verdict === "resolved") ? "Play again from shift 1" : `Continue with shift ${next}`}</button><span class="note">About ten minutes a shift. Best on a computer.</span></p>
+          <p class="row"><button class="main" onClick={() => onPlay(next)}>{!Object.keys(best).length ? "Start the first shift" : SHIFTS.every((s) => best[s.id]?.verdict === "resolved") ? "Play again from shift 1" : `Continue with shift ${next}`}</button><span class="note">Best on a computer. Works on a phone.</span></p>
         </div>
         <City sim={sim} moving />
       </div>
